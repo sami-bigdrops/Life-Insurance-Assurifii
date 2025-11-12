@@ -13,264 +13,220 @@ export default function TermsOfUse() {
           <div className="space-y-8">
             <section>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                <strong>Last Updated March 18, 2024</strong>
+                <strong>Last Updated: January 1, 2025</strong>
               </p>
               
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Welcome to GovLoanOptions.com (hereinafter referred to as &quot;Company&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;). Before you begin to use the Website, please take a moment to review these Terms of Use (&quot;TOU&quot; or the &quot;Agreement&quot;) which is a legal agreement. By submitting any information on this Website, you agree to be bound by the TOU. The Agreement describes the terms and conditions which govern your use of the Website and the products and services provided through or in connection with the Website (collectively, &quot;Service&quot;), which may be updated by us from time to time without notice to you. We may also offer other services that are governed by different terms and conditions. You must read and agree with all of the terms and conditions contained in this Agreement and the posted Privacy Policy then in effect (&quot;Privacy Policy&quot;), which is incorporated by reference, before you use the Service. If you do not agree to be bound by this Agreement, you may not use or access the Service.
-              </p>
-            </section>
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">1. USER AGREEMENT.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                By using this Website, you agree to be bound by and to comply with these TOU and the posted Privacy Policy which is incorporated herein as though fully set forth herein. Upon entering the requested information, our technology will forward your information to one or more of our participating providers or to an aggregator and their providers who may contact you regarding your request for services or products. This may be done automatically and a new window may appear or the provider may contact you directly by telephone, email or mail as set forth below. WE ARE NOT RESPONSIBLE FOR ANY ACTIONS AFTER YOU HAVE LEFT THIS WEBSITE. UPON ENTRY INTO A PARTICIPANT&apos;S WEBSITE LINKED TO THIS WEBSITE, YOU SHOULD CAREFULLY REVIEW THE PRIVACY POLICY AND TERMS AND CONDITIONS OF USE OF THAT WEBSITE BEFORE ENTERING ANY PERSONAL INFORMATION AS THOSE POLICES AND TERMS WILL DIFFER FROM THESE.
-              </p>
-              
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                In order to provide you the services you have requested, you are expressly giving your permission to provide any information collected on this Website to third parties. As such, you are expressly giving your permission for such third parties to contact you by mail, email, text messaging or telephone. By registering and using this Website, you agree that such act constitutes a purchase, an inquiry and/or an application for purposes of the Amended Telemarketing Sales Rule, 16 CFR §310 et seq. (the &quot;ATSR&quot;). Notwithstanding that your telephone number may be listed on the Federal Trade Commission&apos;s Do-Not-Call List (or a
-              </p>
-              
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                If, at any time, you do not wish to be bound by these conditions or you are unsatisfied with the Website, its content or other legal notices, you agree that your sole and exclusive remedy is to discontinue using this Website and you may opt-out using the method given below. You further represent and warrant that:
-              </p>
-              
-              <ul className="list-disc list-inside text-sm sm:text-base text-gray-700 leading-relaxed mb-4 space-y-2">
-                <li>You are at least 18 years of age and possess the legal authority to enter into an agreement and to use the Website in accordance with these TOU;</li>
-                <li>All information supplied by you is true and accurate (without limitation of the foregoing, the provision of any speculative, incorrect, misleading, false or fraudulent information is prohibited);</li>
-                <li>You understand and agree that Company may share personally identifiable information and other information provided by, and aggregated information about you and other users with its vendors, sponsors, providers, service providers and marketers, lookup and reference services, other unaffiliated third parties, and other entities that Company believes are able to provide its Website users with offers and opportunities, as more fully described in the Company&apos;s posted Privacy Policy</li>
-                <li>You understand that abuse of this Website may result in your being denied access to such Website, as determined by Company in its sole discretion;</li>
-                <li>You understand and agree that Company controls only the landing page and intake forms on this Website. Upon entry of the requested information, a participating Provider will be contacting you directly to provide you with information regarding their services and may utilize the information you provide to connect you with their services, including but not limited to perform a &quot;soft&quot; inquiry of credit. Company shall not be responsible for any Provider or aggregators contact with you or any subsequent agreement you may enter into with such Provider or aggregator; and</li>
-                <li>Your use of the Services on this Website is subject to all applicable federal, state and local laws and regulations;</li>
-                <li>You also give us permission to send you periodic updates of services and products which may be of interest to you through email, mail, or telemarketing; You understand that our providers may maintain the information you submitted to us whether you elect to use their services or not. In the event you no longer want to receive communications from one of our providers, you agree to notify the partner directly.</li>
+              These Terms of Use apply in connection with any websites, online services, and/or applications owned or operated by Assurifii, (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;), including, without limitation, in connection with:
+              <ul className="list-disc list-inside text-sm sm:text-base text-gray-700 leading-relaxed mb-4 space-y-2 ml-4">
+                <li>the websites currently located at Assurifii.com and any other website owned by us upon which this Terms of Use is linked (collectively, the &quot;Site&quot;); and</li>
+                <li>any other interactive features, widgets, products, services, and resources offered by us and/or our affiliates, distributors, or licensees through, and all other content within, the Site (all of which are collectively referred to as the &quot;Services&quot;).</li>
               </ul>
-              
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-semibold">
-                THIS SITE IS NOT AVAILABLE TO CITIZENS OF MEMBER-STATES OF THE EUROPEAN UNION. We may take steps to prevent European Union member citizens from accessing the Site, including (though not necessarily) geoblocking or other technical means of restricting access. Nonetheless, there is no perfect technical solution to accomplish this, so if you are a citizen a European Union member state, please discontinue all use of the Site or our Services and refrain from doing so in the future.
               </p>
             </section>
-
             <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">2. SERVICES.</h2>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-4">1. General Provisions</h2>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                The Website is an online network marketplace. You understand and agree that if you submit a request through the Website, we will share your personal information (such as your full name, address, telephone number, and financial information) with participating providers in our network to process and fulfill your request. You understand and agree that we are not a mortgage refinance company, and do not undertake a credit analysis or make credit decisions in connection with the Service (however the participating providers in our network may perform such actions) and that we are not a party to any agreement that you may make with any participating service provider whom you choose to use or from whom you obtain mortgage refinancing.
-              </p>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                The participating provider(s) with whom you contract to assist you is solely responsible for its services to you. You further acknowledge and agree that we are not acting as your agent or broker and are not recommending any particular service provider to you. Any compensation we may receive is paid by the participating service provider for advertising services we provided to them. We do not charge you a fee to use the Website. You understand that the requirements for a particular service are made by the participating service providers and we do not endorse, warrant, or guarantee the products or service provider or installer. Nothing contained in this Agreement shall constitute an offer or promise for a loan commitment or mortgage refinancing.
-              </p>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                You agree that we shall not be liable for any damages or costs of any type which arise out of or in connection with your use of the service provider&apos;s services. You also give us permission to send you periodic updates of services and products which may be of interest to you. Please note that information we provide you either on the website or by email may not be used as the sole basis for your decision to retain a particular service provider, and their services may not meet your particular needs. Please seek the advice of an appropriate professional for an assessment of the loan information provided by the lender.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">3. CHANGES TO THE AGREEMENT AND POLICIES.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                We reserve the right to make material changes to this Agreement from time to time, by posting the updated versions on the Website. By using the Website, you agree to be bound by any such revisions and should therefore periodically visit the Website to determine the then-current Agreement to which you are bound. Your use of the Website after such modifications will constitute your acknowledgment of the modified Agreement; and agreement to abide and be bound by the modified Agreement.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">4. REJECTION, TERMINATION AND CANCELLATION.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Company or its participating service provider may reject any registration or subsequent application from any person with or without cause at their sole discretion. Your status as a registered user creates only a customer relationship with Company and does not create an employment relationship, an independent contractor relationship, an agency relationship, or any other relationship. You may cancel your request at any time by sending an e-mail to <a href="mailto:contact@assuriffii.com" className="text-[#1E3A8A] hover:underline font-medium">contact@assuriffii.com</a>.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">5. PROHIBITED USER CONDUCT.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                <strong>A.</strong> You are prohibited from any conduct that, in Company&apos;s sole discretion, restricts or inhibits any other user from using or enjoying the Website or any linked Website. You are prohibited from accessing or attempting to access private areas of the Website or any other user&apos;s information. You are prohibited from impersonating any person or entity or otherwise falsely stating or misrepresenting your affiliation with a person or entity.
-              </p>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                <strong>B.</strong> You are prohibited from using any data, content, and any information provided or used on the Website, as well as your use of our Website, products and services which will infringe or facilitate infringement on any copyright, patent, trademark, trade secret, or other proprietary, publicity, or privacy rights of any person or entity, including third-parties. You are prohibited from using any data, content or information which contains or promotes any viruses, Trojan horses, worms, time bombs or other computer programming or code that is designed or intended to damage, destroy, intercept, download, interfere, manipulate, or otherwise interrupt or expropriate the Website, data, personal information, software, equipment, servers, or content or facilitate or promote hacking or similar conduct.
-              </p>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                You are prohibited from harvesting, sweeping, or use any other means, to collect information about users of the Website; Use automated means, including spiders, robots, bots, scripts, crawlers, or the like, in connection with any activity on the Website; Resell, assign, sublicense, otherwise transfer, or delegate your rights or obligations under these TOU without the prior express written authorization of Company; Modify, publish, transmit, transfer or sell, reproduce, create derivative works from, distribute, perform, link, display or in any way exploit any Website content; or except as otherwise expressly permitted on the Website, use any information you may obtain from the Website (including without limitation, user information) to send any other person unsolicited messages, commercial or otherwise, by electronic, telephonic, postal or other means.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">6. MARKETING MATERIALS.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                By signing up at the Website, you are giving your consent to receive promotions or newsletters from Company, our affiliates and/or third-party marketers. If you do not wish to receive these emails, you may request to be removed by using the opt-out mechanism listed in the email messages you receive. To opt-out of email promotions from Company alone, you may simply use our convenient Opt-Out Page located at the bottom of the first page of the Website. Please note that exercising an opt-out mechanism only applies to the company with which you exercised that right.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">7. THIRD PARTY CONTENT/PROMOTIONS, THIRD PARTY PRODUCTS, AND THIRD THIRD PARTY WEBSITE ACTIVITIES.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                The Website may display and make available content, promotions, advertisements, and offers provided by third parties (&quot;Third Party Promotions&quot;), as well as goods and services offered by third parties (&quot;Third Party Products&quot;). You understand and agree that Company shall not be responsible and shall have no liability for any Third Party Promotion or Third Party Product or for your activities on any third party Websites for whom Company displays offers (&quot;Third Party Website Activity&quot;), and that you participate in or choose to click on a Third Party Promotion, purchase and/or use a Third Party Product, or participate in a Third Party Website Activity solely at your own risk. You agree that your sole remedy in connection with any Third Party Promotion, Third Party Product or Third Party Website Activity will be with the applicable Third Party offering the Third Party Promotion, Third Party Product or Third Party Website Activity and that you shall have no remedy against Company arising from your use of or participation in, or inability to use or participate in, any Third Party Promotion, Third Party Product or Third Party Website Activity.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">8. RELATIONSHIP WITH MARKETING PROVIDERS.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                This is an independent Website and is not affiliated with any of the listed products or services. Trademarks, service marks, logos, and/or domain names are the property of their respective owners, who have no association with or make any endorsement of the products or services provided by this Website. Furthermore, participating service providers are independent third parties and this Website is not acting as a principal, agent or broker with respect to any providers.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">9. LINKED WEBSITES.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                You may be able to link to third parties Websites (&quot;Linked Websites&quot;) from the Website. Linked Websites are not, however, reviewed, controlled, or examined by Company in any way and Company is not responsible for the content, availability, advertising, products or other materials of any such Linked Websites, or any additional links contained therein. Except as otherwise noted on the Website, these links do not imply Company endorsement of, or association with, the Linked Websites.
-              </p>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                In no event shall Company be liable, directly, or indirectly, to anyone for any loss or damage arising from or occasioned by the creation or use of links to the Linked Websites, the Linked Websites themselves, your participation in activities on such Linked Websites, or the information, material, products, or services accessed through these Linked Websites. You should direct any concerns to that Website&apos;s administrator or webmaster. Company reserves the exclusive right, at its sole discretion, to add, change, decline or remove, without notice, any feature or link to any of the Linked Websites from the Website and/or introduce different features or links.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">10. ELECTRONIC COMMUNICATIONS/NOTICES AND INFORMATION DELIVERED ELECTRONICALLY.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                Assurifii and Providers may choose to electronically deliver all information related to its services and your requests. Assurifii and Providers electronic communications to you may transmit or convey information about action taken on your request, portions of your request that may be incomplete or require additional explanation, any notices required under applicable law, which may include any Federal Truth-in-Lending disclosures, State disclosures, other terms, conditions and documents, and the privacy policies of Assurifii and Providers.
-              </p>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                You agree to receive all current and future notices, disclosures, communications and information, and to do business electronically with Assurifii and Providers. This means that Assurifii and Providers may communicate with you by sending a message to the email address you provided or at another address that may be associated with you that we receive from Providers or other parties. You agree that you meet the below technical requirements and are able to access and retain copies of notices and information sent or made available electronically.
+              THESE TERMS OF USE TOGETHER WITH THE PRIVACY POLICY AND ANY SUPPLEMENTAL TERMS, CONDITIONS, OR RULES POSTED TO A SPECIFIC AREA OF THE SITE/SERVICES (COLLECTIVELY, &quot;TERMS&quot;) SET FORTH THE LEGALLY BINDING TERMS GOVERNING YOUR USE OF THE SITE AND SERVICES. IF YOU ENTER INTO A SEPARATE WRITTEN AGREEMENT WITH US (FOR EXAMPLE, AN ADVERTISER OR AFFILIATE AGREEMENT) SUCH AGREEMENT WILL TAKE PRECEDENCE OVER THESE TERMS IN THE EVENT OF A CONFLICT BETWEEN SUCH AGREEMENT AND THESE TERMS.
               </p>
               
-              <div className="mb-4">
-                <h3 className="text-base sm:text-lg font-semibold text-[#1E3A8A] mb-2">Technical Requirements</h3>
-                <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-2">To access and retain information and notices we send or make available to you electronically, you will need:</p>
-                <ul className="list-disc list-inside text-sm sm:text-base text-gray-700 leading-relaxed space-y-1">
-                  <li>Internet access with 128-bit encryption</li>
-                  <li>Adobe Acrobat Reader 6 or higher</li>
-                  <li>Ability to print</li>
-                  <li>Internet Explorer 8 or higher</li>
-                  <li>Email Access</li>
-                  <li>Firefox version 3.6 or higher</li>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              By entering the Site or using the Services, you acknowledge and agree to all terms, conditions, and rules stated in these Terms. You are not permitted or authorized to use the Site or Services if you do not agree to be legally bound by these Terms. Please read these Terms carefully.
+              </p>
+              
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                We may, in our sole and absolute discretion, modify these Terms from time to time and we reserve the right to make changes at any time, without notice or obligation, to any of the Terms, Site, or Services. By entering the Site or using the Services, you acknowledge and agree that you shall be bound by any such revisions as of the moment they are made. We suggest periodically visiting this page of the Site to review these Terms.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-4">2. Jurisdiction and Governing Law</h2>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                By entering the Site or using the Services, you acknowledge and agree that they are intended for use only by citizens and residents of the United States of America residing within the United States of America aged 18 years or older and will only be governed according to the laws of the State of California without regard to conflicts of laws principles. If you are not a member of the intended audience (as defined above), you are prohibited from accessing the Site or using the Services in any way, shape or form.
+              </p>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                We may assign our rights and obligations under these Terms, including in connection with a merger, acquisition, a sale of assets or by operation of law.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-4">3. Content</h2>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              The Site/Services provide you with information about insurance products and services and connects you with insurance agents, insurers, and third-party insurance service websites (such websites and their operators are referred to herein as &quot;Insurance Services&quot;) who may be able to provide insurance products and services. If you are an insurance agent, insurer, or Insurance Service, you may use the Site or Services to market your products to consumers or obtain information about consumers interested in insurance products. All of this information and any other information we provide to you through the Site/Services is referred to herein as &quot;Content.&quot; Although we make all reasonable efforts to ensure that it is correct and up-to-date, we cannot and do not guarantee 100% accuracy. WE THEREFORE DISCLAIM, TO THE FULLEST EXTENT PERMITTED BY LAW, ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION, ANY IMPLIED WARRANTIES OF TITLE, MERCHANTABILITY, NON-INFRINGEMENT AND FITNESS FOR A PARTICULAR PURPOSE AND ALL WARRANTIES REGARDING SECURITY, CURRENCY, CORRECTNESS, QUALITY, ACCURACY, COMPLETENESS, RELIABILITY, PERFORMANCE, TIMELINESS, OR CONTINUED AVAILABILITY WITH RESPECT TO THE SITE AND CONTENT. To the extent any applicable jurisdiction does not allow the exclusion of certain warranties, some of the above exclusions do not apply.
+              </p>
+
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              The Site also offers job opening information and provides ways for you to apply for employment. You understand that nothing contained on the Site constitutes an offer of employment by us.
+              </p>
+
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                If you are a consumer seeking insurance products, please be aware that we are not an insurance company or an insurance agent in this context. We help connect individuals and businesses with companies that may be able to provide insurance products. We do not charge individuals or businesses to submit inquiries regarding obtaining insurance through our Site/Services, instead, we receive a payment from the companies with whom we connect potential buyers. We do not endorse or recommend any particular insurance agent, insurer, or Insurance Service, nor do we recommend any particular insurance product(s). We do not provide insurance, tax, or financial advice of any kind. We do not guarantee that any of the insurance agents, insurers, or Insurance Services with whom we may connect you will contact you, provide you coverage, or honor any advertised discounts. We do not control and are not responsible for any communications between you and any insurance agent, insurer, or Insurance Service.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">4. Password and Account Security</h2>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
+              In certain circumstances, you may create your own account on the Site/Services by completing a registration process. In doing so, you must provide us with accurate and complete registration information and update us if this information changes.
+              </p>
+
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                If you create an account, we will assign you, and/or allow you to select, a password within our security guidelines and requirements. You must keep your password confidential, and you may not permit any other person to use your password or your account for any purpose. You will be responsible for all use of your password, including, without limitation, any use by any authorized or unauthorized third party. You must notify us immediately if you believe your password may have been used by any unauthorized person or entity. For security purposes, we recommend you change your password at least once every 12 weeks. Under no circumstance should you respond to a request for your password. Our employees will never ask for your password. You must notify us immediately if you receive such a request. We reserve the right to suspend or terminate your use of the Site/Services with or without notice to you if we believe that your password is being used without permission or otherwise in a manner that may disrupt the Site/Services.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">5. Consent for Communications</h2>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              If you provide your telephone number to us via the Site or Services, you give your electronic signature and consent for us to send you marketing calls/text messages at that number <strong>USING AN AUTODIALER AND/OR PRERECORDED MESSAGES.</strong> You also acknowledge that your consent to receive these marketing communications is not required to purchase any goods or services. STANDARD MESSAGE AND DATA RATES MAY APPLY.
+              </p>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              If you provide your telephone number to us via the Site or Services <strong>STRONGLY AND GIVE CONSENT FOR COMMUNICATIONS FROM THIRD PARTIES WITH WHOM WE MAY SHARE YOUR INFORMATION,</strong> you give your electronic signature and consent for us AND SUCH THIRD PARTIES to send you marketing calls/text messages at that number using an autodialer AND/OR PRERECORDED MESSAGES. You also acknowledge that your consent to receive these marketing communications is not required to purchase any goods or services. STANDARD MESSAGE AND DATA RATES MAY APPLY.
+              </p>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              IF YOU PARTICIPATE IN OUR SMS TEXTING PROGRAM, YOU ALSO AGREE TO OUR SMS TEXTING PROGRAM TERMS AND CONDITIONS LOCATED AT THE END OF THESE TERMS.
+              </p>
+
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              <strong>Call Recording.</strong> You understand that all calls to or from Assurifii, including, without limitation, Call Transfers, may be monitored or recorded for the purpose of review and analysis by Assurifii. By using our website you consent to this recording and agree to obtain the consent of its agents, employees, contractors, and anyone else who may be recorded on any call to or from Assurifii. Call recordings may be stored and analyzed by Assurifii for an indefinite period of time.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">6. Our Intellectual Property</h2>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                All images, text, sound, photos, custom graphics, button icons, the collection and compilation and assembly thereof, and the overall “look and feel” and distinctiveness of the Site constitute trade dress and are either our property or used on this Site with permission. The absence on the Site of our name or logo does not constitute a waiver of our trademark or other intellectual property rights relating to such name or logo. All other product names, company names, marks, logos, and symbols appearing on the Site may be the trademarks and the property of their respective owners.
+              </p>
+
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                You acknowledge and agree that information and services available on the Site/Services are protected by copyrights, trademarks, service marks, patents, trade secrets, or other proprietary rights and laws and are owned or licensed by us. Except as expressly authorized by us, either in these Terms or elsewhere, you agree not to sell, license, rent, modify, distribute, copy, reproduce, approximate, transmit, reverse engineer, publicly display, publicly perform, publish, adapt, edit, or create derivative works from the Site, Services, or Content. Without waiving any of the foregoing rights, you may print or download information from the Site for your own personal, non-commercial home use, provided that you keep intact all copyright and other proprietary notices. Systematic retrieval of information from the Site/Services to create or compile, directly or indirectly, a collection, compilation, database, or directory without written permission from us is prohibited.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">7. Digital Millennium Copyright Act Notice</h2>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
+              If you believe that any material on the Site/Services infringes your copyright rights, please contact our designated agent for Digital Millennium Copyright Act notices by mailing at <a href="mailto:contact@assurifii.com" className="text-[#1E3A8A] hover:underline font-medium">contact@assurifii.com</a>.
+              </p>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              In your notice, please include:
+              <ul className="list-disc list-inside text-sm sm:text-base text-gray-700 leading-relaxed mb-4 space-y-2 ml-4">
+                <li>Your physical or electronic signature;</li>
+                <li>Identification of the copyrighted work you claim to have been infringed, or, if there are multiple copyrighted works, a list of such works;</li>
+                <li>Identification of the material that you claim to be infringing, and where the material is located on the Site;</li>
+                <li>Your permanent home or business (if applicable) address (no P.O. Boxes, please), telephone number, and email address;</li>
+                <li>A statement that you have a good faith belief that use of the material in the manner complained of is not authorized by you or the law; and</li>
+                <li>A statement, under penalty of perjury, that the information in your notice is accurate.</li>
+              </ul>
+              </p>
+
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              If the notice is submitted by someone else on your behalf, the notice must also contain a signed and notarized statement, under penalty of perjury, stating that the person submitting the notice is authorized to act on your behalf.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">8. Submissions</h2>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                The Site and/or Services may let you submit material to us or to third parties: for example, you may be able to submit a request for an insurance quote, send us messages, complete a &quot;&contact us&quot; form, post a review/testimonial, or post to a forum or message board. In these Terms, we use &quot;Submissions&quot; to refer to any material of any kind that you submit to us or third parties through the Site, including text, files, images, photos, video, sounds, and musical or literary works.
+              </p>
+
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                We are not responsible for the content of Submissions provided by you or any other user. We do not necessarily endorse any opinion contained in such material. We make no warranties or representations, express or implied, about Submissions, including as to their legality or accuracy.
+              </p>
+
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                We reserve the right, but are under no obligation, to refuse, remove, or edit any of your Submissions, or to restrict, suspend, or terminate your access to all or any part of the Site/Services, and we may do this with or without giving you any prior notice.
+              </p>
+              
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                We may link Submissions or parts of Submissions to other material, including material submitted by other users or created by us or third parties. We may use Submissions for our business purposes, for example, to examine trends or categories or to promote, market, or advertise our services or the products and services of others. You acknowledge that we may commercially benefit from use of your Submissions.
+              </p>
+
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                Each time you make a Submission, you represent and warrant as follows:
+                <ul className="list-disc list-inside text-sm sm:text-base text-gray-700 leading-relaxed mb-4 space-y-2 ml-4">
+                  <li>You own your Submission or have the right to submit it, and in submitting it you will not be infringing any rights of any third party, including intellectual property rights (such as copyright or trademark), privacy or publicity rights, rights of confidentiality, or rights under contract.</li>
+                  <li>Your Submission is not illegal, obscene, defamatory, threatening, pornographic, harassing, hateful, in any way offensive, and does not encourage conduct that would be considered a criminal offense, and does not give rise to civil liability, violate any law, or is otherwise deemed inappropriate.</li>
+                  <li>Your Submission does not identify any individual (including by way of name, address, picture, or video) under the age of 18 and if your Submission identifies any individual over the age of 18, you have that person&apos;s consent to being identified in exactly that way in your Submission.</li>
+                  <li>You are not impersonating any other person, intentionally or otherwise.</li>
+                  <li>You will not collect usernames and/or email addresses of others for the purpose of sending unsolicited or unauthorized emails.</li>
+                  <li>You will not engage in criminal or tortious activity, including fraud, spamming, spimming, sending of viruses or other harmful files, copyright infringement, patent infringement, or theft of trade secrets or attempt to impersonate another user or person.</li>
+                  <li>You will not engage in any automated use of the system, such as using scripts to alter our Content.</li>
+                  <li>You will not, without authorization, access, tamper with, or use non-public areas of the Site, our computer systems, or the technical delivery systems of our service providers.</li>
+                  <li>Except as necessary to maintain your own computer security by use of commercial-off-the-shelf anti-virus or anti-malware products, you will not attempt to probe, scan, or test the vulnerability of the Site or any other component of our system or network or breach any security or authentication measures.</li>
                 </ul>
-              </div>
-              
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                You have the right to receive any document in non-electronic form and to withdraw your consent to electronic delivery at any time by contacting Assurifii at <a href="mailto:contact@assurifii.com" className="text-[#1E3A8A] hover:underline font-medium">contact@assurifii.com</a>.
+              </p>
+
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                We are entitled to identify you to third parties who claim that their rights have been infringed by your Submission.
+              </p>
+
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              Submissions are not considered to be confidential. You agree not to make any Submission in which you have any expectation of privacy. We do not claim any ownership rights in Submissions; however, by making a Submission you hereby grant us an irrevocable, perpetual, fully sub-licensable, non-exclusive, royalty-free, worldwide license to use, telecast, copy, perform, display, edit, distribute, reproduce, modify, adapt, and otherwise exploit the Submission, or any portion thereof, and any ideas, concepts, or know how contained therein, with or without attribution, and without the requirement of any permission from or payment to you or to any other person or entity, in any manner (including, without limitation, for commercial, publicity, trade, promotional, or advertising purposes) and in any and all media now known or hereafter devised, and to prepare derivative works of, or incorporate into other works, such Submission, and to grant and authorize sublicenses of the foregoing without any payment of money or any other form of consideration to you or to any third party. You represent and warrant that you own or otherwise control the rights to your Submission. You agree to indemnify and hold harmless us and our Affiliates (as defined below) for all costs, fees (including but not necessarily limited to attorney&apos;s fees and costs) and claims arising from or in connection with any claims to any rights in your Submission or any damages arising from your Submission.
               </p>
             </section>
 
             <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">11. INTELLECTUAL PROPERTY RIGHTS.</h2>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-4">9. Disclaimers & Limitation of Liability</h2>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                The Website contains intellectual property owned by Company and other parties. As between Company and you, Company is the sole owner of the Website and all materials on or available through the Website, including without limitation, all applicable U.S. and non-U.S. copyrights, patents, trademarks, and trade secrets, and other intellectual property rights thereto (collectively, the &quot;Website Content&quot;). Except as otherwise specifically provided in these TOU, you may not download or save a copy of the Website content or any portion thereof, for any purpose; however, you may print a copy of individual screens appearing as part of the Website content solely for your personal, non-commercial use or records, provided that any Company or other marks, logos or other legends that appear on the copied screens remain on, and are not removed from, the printed or stored images of such screens.
-              </p>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Except as otherwise expressly permitted herein, you may not modify, copy, publish, display, transmit, adapt or in any way exploit any portion of the Website content unless you first obtain prior written consent from Company -- and from all other entities with an interest in the relevant intellectual property. Any unauthorized attempt to modify any Website content, to defeat or circumvent Company security features, or to utilize this Website for other than its intended purposes is strictly prohibited.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">12. DISCLAIMER OF WARRANTIES.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                Except as expressly set forth herein, Company is not responsible for any incorrect or inaccurate information or entry of information, whether caused by users of the Website or by any of the equipment or programming associated with or utilized in connection with the Website or the products or services provided on or through the Website, or by any technical or human error which may occur in the processing of information received by Company. Company assumes no responsibly for any error, omission, interruption, deletion, defect, delay in operation or transmission, communications line failure, theft or destruction or authorized access to, or alteration of, information received or submitted in connection with the Website.
+              YOU USE THE SITE AND SERVICES AT YOUR OWN RISK. THE SITE AND SERVICES ARE PROVIDED ON AN &quot;AS IS&quot; AND &quot;AS AVAILABLE&quot; BASIS. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, WE AND OUR AFFILIATES, DISTRIBUTORS, SERVICE PROVIDERS, VENDORS, AND LICENSEES, AND OUR AND THEIR RESPECTIVE OFFICERS, EMPLOYEES, MANAGERS, DIRECTORS, SHAREHOLDERS, MEMBERS, PARENTS, SUBSIDIARIES, CORPORATE AFFILIATES, AGENTS, AND LICENSORS (REFERRED TO COLLECTIVELY AS &quot;AFFILIATES&quot;) DISCLAIM ALL WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, WITH RESPECT TO THE SITE/SERVICES (INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR USE OR PURPOSE, AND NON-INFRINGEMENT).
               </p>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                Company is not responsible for any problems, errors or technical malfunction of any telephone network or lines, computer on-line systems, servers or providers, computer equipment, or software, or any failure of email on account of technical problems or traffic congestion on the Internet or at any Website or combination thereof, including injury or damage to participants or to any other person&apos;s computer related to or resulting from use of the Website or Website Content.
+              IN PARTICULAR, WE AND OUR AFFILIATES MAKE NO REPRESENTATIONS OR WARRANTIES ABOUT THE AVAILABILITY, QUANTITY, ACCURACY, OR COMPLETENESS OF CONTENT AVAILABLE ON OR THROUGH THE SITE/SERVICES OR THE CONTENT OF ANY WEBSITES OR RESOURCES LINKED TO THE SITE/SERVICES. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, WE AND OUR AFFILIATES WILL HAVE NO LIABILITY FOR ANY:  (A) ERRORS, MISTAKES, OR INACCURACIES OF CONTENT; (B) PERSONAL INJURY OR PROPERTY DAMAGE RESULTING FROM YOUR ACCESS TO OR USE OF THE SITE; (C) ANY UNAUTHORIZED ACCESS TO OR USE OF OUR SERVERS OR OF ANY PERSONAL OR FINANCIAL INFORMATION; (D) ANY INTERRUPTION OF TRANSMISSION TO OR FROM THE SITE; (E) ANY BUGS, VIRUSES, TROJAN HORSES, OR THE LIKE WHICH MAY BE TRANSMITTED ON OR THROUGH THE SITE; OR (F) ANY LOSS OR DAMAGE OF ANY KIND INCURRED AS A RESULT OF THE USE OF ANY CONTENT POSTED, E-MAILED, TRANSMITTED, OR OTHERWISE MADE AVAILABLE ON OR THROUGH THE SITE/SERVICES.
               </p>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4 font-semibold">
-                THIS WEBSITE, INCLUDING THE WEBSITE CONTENT IS PROVIDED &quot;AS IS&quot; AND &quot;AS AVAILABLE,&quot; WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED. WITHOUT LIMITATION OF THE FOREGOING, COMPANY, AND ITS PARENT, SUBSIDIARIES, PARTNERS, AGENTS, AFFILIATES, LICENSORS, SERVICE PROVIDERS, ADVERTISERS, SUCCESSORS AND ASSIGNS SPECIFICALLY DISCLAIM ANY AND ALL WARRANTIES, INCLUDING, BUT NOT LIMITED TO: (i) ANY WARRANTIES CONCERNING THE AVAILABILITY, ACCURACY, APPROPRIATENESS, RELIABILITY, TIMELINESS, USEFULNESS, OR OTHERWISE OF THE WEBSITE, AND THE WEBSITE CONTENT; AND (ii) ANY WARRANTIES OF TITLE, WARRANTY OF NON-INFRINGEMENT, WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
-              </p>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                COMPANY DOES NOT WARRANT OR GUARANTEE THAT ANY PORTION OF THE WEBSITE OR THE WEBSITE CONTENT WILL BE FREE OF INFECTION BY VIRUSES, WORMS, TROJAN HORSES OR ANYTHING ELSE MANIFESTING CONTAMINATING OR DESTRUCTIVE PROPERTIES; OR THAT ACCESS TO THE WEBSITE OR WEBSITE CONTENT WILL BE UNINTERRUPTED OR ERROR-FREE.
-              </p>
-            </section>
 
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">13. LIMITATION OF LIABILITY.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-semibold">
-                IN NO EVENT WILL COMPANY, ITS PARENTS, SUBSIDIARIES, PARTNERS, AGENTS, AFFILIATES, LICENSORS, PROVIDERS, SUCCESSORS AND ASSIGNS AND THEIR RESPECTIVE OFFICERS, DIRECTORS, AND EMPLOYEES AND SHAREHOLDERS BE LIABLE TO ANY PARTY (i) FOR ANY INDIRECT, DIRECT, SPECIAL, PUNITIVE, INCIDENTAL OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS OF PROGRAMS OR INFORMATION, AND THE LIKE), OR ANY OTHER DAMAGES ARISING IN ANY WAY OUT OF THE AVAILABILITY, USE, RELIANCE ON, OR INABILITY TO USE THE WEBSITE OR WEBSITE CONTENT, EVEN IF ALL SUCH PARTIES SHALL HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES, AND REGARDLESS OF THE FORM OF ACTION, WHETHER IN CONTRACT, TORT, OR OTHERWISE; (ii) FOR ANY CLAIM OR DAMAGES IN EXCESS OF $500; OR (iii) FOR ANY CLAIM ATTRIBUTABLE TO ERRORS, OMISSIONS, OR OTHER INACCURACIES IN, OR DESTRUCTIVE PROPERTIES OF THE WEBSITE OR THE WEBSITE CONTENT.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">14. EXCLUSIONS AND LIMITATIONS.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-semibold">
-                SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF CERTAIN WARRANTIES OR THE LIMITATION OR EXCLUSION OF LIABILITY FOR INCIDENTAL OR CONSEQUENTIAL DAMAGES. ACCORDINGLY, OUR LIABILITY IN SUCH JURISDICTION SHALL BE LIMITED TO THE MAXIMUM EXTENT PERMITTED BY LAW.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">15. MONITORING WEBSITE USAGE.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                You agree that Company may electronically monitor the Website and disclose any content, records, or electronic communication of any kind (i) to satisfy any legal process or request; (ii) to operate the Website; or (iii) to protect Company rights or the rights of the users, sponsors, providers, licensors, or merchants.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">16. INDEMNITY.</h2>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                You agree to defend, indemnify and hold Company, its parents, subsidiaries, partners, agents, affiliates, licensors, providers, successors and assigns and their respective officers, directors, employees and shareholders harmless from any and all claims, liabilities, costs and expenses, including reasonable attorneys fees, arising in any way from, in connection with or as a result of your use or inability to use the Website and or Website Content, any information provided to you by the Website, or any violation of these TOU by you.
+              TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, NEITHER WE NOR OUR AFFILIATES WILL BE LIABLE UNDER ANY THEORY OF LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES, INCLUDING DAMAGES FOR LOSS OF REVENUES, PROFITS, GOODWILL, USE, DATA, OR OTHER INTANGIBLE LOSSES (EVEN IF SUCH PARTIES WERE ADVISED OF, KNEW OF OR SHOULD HAVE KNOWN OF THE POSSIBILITY OF SUCH DAMAGES), ARISING FROM OR RELATING TO USE OF THE SITE/SERVICES. WITHOUT LIMITING THE FOREGOING, IN NO EVENT SHALL OUR TOTAL LIABILITY TO YOU FOR ANY DAMAGES, LOSSES, AND CAUSES OF ACTION EXCEED FIVE DOLLARS ($5.00).
               </p>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-semibold">
-                YOU HEREBY AGREE TO WAIVE ALL LAWS THAT MAY LIMIT THE EFFICACY OF SUCH RELEASES. FOR EXAMPLE, YOU SPECIFICALLY AGREE TO WAIVE THE PROVISIONS OF CALIFORNIA CIVIL CODE SECTION 1542, WHICH PROVIDES; &quot;A GENERAL RELEASE DOES NOT EXTEND TO CLAIMS WHICH THE CREDITOR DOES NOT KNOW OR SUSPECT TO EXIST IN HIS FAVOR AT THE TIME OF EXECUTING THE RELEASE, WHICH IS KNOWN BY HIM, MUST HAVE MATERIALLY AFFECTED HIS SETTLEMENT WITH THE DEBTOR.&quot;
-              </p>
-            </section>
 
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">17. RELEASE.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-semibold">
-                YOU HEREBY AGREE TO RELEASE, REMISE AND FOREVER DISCHARGE COMPANY AND ITS AFFILLIATES, PARTNERS, SERVICE PROVIDERS, CLIENTS, VENDORS, AND CONTRCTORS AND EACH OF THEIR RESPECTIVE AGENTS, DIRECTORS, OFFICERS, EMPLOYEES, AND ALL OTHER RELATED PERSONS OR ENTITIES FROM ANY AND ALL MANNER OF RIGHTS, CLAIMS, COMPLAINTS, DEMANDS, CAUSES OF ACTION, PROCEEDINGS, LIABLITIES, OBLIGATIONS, LEGAL FEES, COSTS, AND DISBURSEMENTS OF ANY NATURE WHATSOEVER, WHETHER KNOWN OR UNKNOWN, WHICH NOW OR HEREAFTER ARISE FROM, RELATE TO, OR ARE CONNECTED WITH YOUR USE OF THE SERVICE.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">18. DEALINGS WITH THIRD PARTIES.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Your correspondence or business dealings with any third parties as a result of your use of this Website and participation in the Service, including, but not limited to, business dealings with service providers, or any other terms, conditions, warranties, representations associated with such dealings, are solely between you and such third party. You agree that Company shall not be responsible or liable for any loss or damage of any sort incurred as the result of any such dealings or as the result of the presence of such third party on the Website.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">19. DISPUTE RESOLUTION.</h2>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                This Agreement will be interpreted in accordance with the laws of the State of California, without regard to the conflicts of laws principles thereof. You agree that any and all disputes, claims or controversies arising out of or relating to your visit to this Website, your dealings with the Company or its partners (whose names you have accessed and read), or this Agreement, its interpretation, performance, or breach, that are not resolved by informal negotiation within thirty (30) days (or any mutually agreed extension of time), shall be submitted to final and binding arbitration before a single arbitrator of JAMS in Los Angeles, California.
+                Some jurisdictions do not allow the exclusion of certain warranties or the limitation or exclusion of liability for incidental or consequential damages. Accordingly, some of the above limitations and disclaimers may not apply to you. To the extent we may not, as a matter of applicable law, disclaim any implied warranty or limit its liabilities, the scope and duration of such warranty and the extent of our liability will be the minimum permitted under such law.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-4">10. Indemnity</h2>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              You agree to defend, indemnify, and hold us, our Affiliates, third-party service providers, employees, contractors, agents, officers, and directors harmless from any and all liabilities, claims, demands, suits, investigations, losses, judgments, costs, and expenses (including reasonable attorneys&apos; fees and costs) that arise out of or are related to your violation or alleged violation of these Terms or use of the Site/Services.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-4">11. Dispute Resolution</h2>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                Any controversy, claim or dispute arising out of or related to these Terms, the Site, or the Services, but not limited to, alleged violations of state or federal statutory or common law rights or duties (a “Dispute”) shall be solely and exclusively resolved according to the procedures set forth in this paragraph. If the parties are unable to resolve any Dispute through informal means, either party may initiate binding arbitration of such Dispute by sending notice demanding arbitration to the other party. The demand for arbitration shall be made within a reasonable time after the Dispute has arisen, but in no event shall it be made more than one year from when the aggrieved party knew or should have known of the controversy, claim, or facts forming the basis of the Dispute. The arbitration shall be initiated and conducted according to American Arbitration Association rules and procedures for consumer arbitration (if you are a consumer) or commercial arbitration (if you are a business) (the “Arbitration Rules”). The arbitration shall be conducted in Franklin County, Ohio before a single neutral arbitrator appointed in accordance with the Arbitration Rules with the option to appeal the arbitrator&apos;s decision to an Optional Appellate Arbitration in accordance with the Arbitration Rules. The arbitrator shall not have the power to award punitive damages against any party. To the fullest extent permitted by applicable law, arbitration costs and fees shall be divided equally between the parties. To the fullest extent permitted by applicable law, attorneys&apos; fees shall be borne by each party independently and no party shall be liable for the attorneys&apos; fees of the other party. Notwithstanding the foregoing, if the arbitrator determines that a filed Dispute is frivolous, the arbitrator, applying applicable law, may award the prevailing party its attorneys&apos; fees and costs. No Disputes may be arbitrated on a class or representative basis and the arbitrator may not consolidate or join the claims of other persons or parties who may be similarly situated. BY AGREEING TO THESE TERMS, EACH PARTY IRREVOCABLY WAIVES ANY RIGHT IT MAY HAVE TO JOIN CLAIMS OR DISPUTES WITH THOSE OF OTHERS IN THE FORM OF A CLASS ACTION, CLASS ARBITRATION, OR SIMILAR PROCEDURAL DEVICE; WAIVES ANY RIGHT IT MAY HAVE TO PRESENT ITS CLAIM OR DISPUTE IN A COURT OF LAW; AND WAIVES ANY RIGHT TO BRING A DISPUTE MORE THAN ONE YEAR FROM WHEN IT KNEW OR SHOULD HAVE KNOWN OF THE CONTROVERSY, CLAIM, OR FACTS FORMING THE BASIS OF THE DISPUTE. Judgment on the award rendered by the arbitrator(s), if any, may be entered for enforcement purposes in any court having jurisdiction thereof.
               </p>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                Either party may commence the arbitration process called for herein if good faith negotiations have failed by submitting a written demand for arbitration with JAMS, and providing a copy to the other party. The arbitration will be conducted in accordance with the provisions of JAMS Comprehensive Arbitration Rules and Procedures in effect at the time of submission of the demand for arbitration. Each party will bear their own costs of arbitration and attorney&apos;s fees. The Arbitrator may not award attorney fees or costs to either party in such arbitration. Judgment on the award rendered by the arbitrator may be entered in the Superior Court of California, Los Angeles County, or the United States District Court for the Central District of California.
-              </p>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Notwithstanding the foregoing, the following shall not be subject to arbitration and may be adjudicated only in the Superior Court of California, Los Angeles County, or the United States District Court for the Central District of California: any dispute, controversy, or claim relating to or contesting the validity of Company&apos;s proprietary rights, including without limitation, trademarks, service marks, copyrights, or trade secrets. To the fullest extent permitted by applicable law, no arbitration under this Agreement shall be joined to an arbitration involving any other party subject to this Agreement, whether through class arbitration proceedings or otherwise. You waive any and all rights to bring any claim in another form other than individual form, including the right to bring a class action in any forum, arbitration or otherwise.
+                Any matters submitted to a court for resolution shall be submitted to the state or federal courts of Franklin County, Ohio and all parties agree to the personal jurisdiction thereof.
               </p>
             </section>
 
             <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">20. WAIVER AND SEVERABILITY OF TERMS.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                The failure by Company to exercise or enforce any right or provision of the Agreement shall not constitute a waiver of such right or provision. If any provision of the Agreement is found by a court of competent jurisdiction to be invalid, the parties nevertheless agree that the court should endeavor to give effect to the parties&apos; intentions as reflected in the provision, and the other provisions of the Agreement remain in full force and effect.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">21. FORCE MAJUERE.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Any delay in the performance of Company shall be excused when such delay in performance is due to any cause or event of any nature whatsoever beyond the reasonable control of Company, including, without limitation, any act of God; any fire, flood, or weather condition; any computer virus, worm, denial of service attack; any earthquake; and any act of a public enemy, war, pandemic, government-mandated lockdown or quarantine, insurrection, riot, explosion or strike.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">22. ENTIRE AGREEMENT.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                This Agreement constitutes the entire agreement between you and Company and governs your use of the Website and Service, superseding any prior agreements. You also may be subject to additional terms and conditions that may apply when you use or purchase other Company services, affiliated services, third party content or third-party software.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-3 sm:mb-4">23. STATUTE OF LIMITATIONS.</h2>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-semibold">
-                YOU AGREE THAT REGARDLESS OF ANY STATUTE OR LAW TO THE CONTRARY, ANY CLAIM OR CAUSE OF ACTION ARISING OUT OF RELATED TO USE OF THE WEBSITE SERVICES OR THIS AGREEMENT MUST BE FILED WITHIN ONE (1) YEAR AFTER SUCH CLAIM OR CAUSE OF ACTION AROSE OR BE FOREVER BARRED.
-              </p>
-            </section>
-
-            <section className="mt-12 p-4 sm:p-6 bg-gray-50 rounded-lg">
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-semibold mb-4">
-                PLEASE PRINT AND RETAIN A COPY OF THIS AGREEMENT FOR YOUR RECORDS.
-              </p>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-4">12. Privacy & Security</h2>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-                If you have any questions regarding this Terms of Use, please contact: <a href="mailto:contact@assurifii.com" className="text-[#1E3A8A] hover:underline font-medium">contact@assurifii.com</a>
-              </p>
-              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                You may write to us at:<br/>
-                1985 Del Amo Blvd #P2150, Torrance, CA, 90501
+                We maintain exclusive control of access and right of access to the Site/Services. You understand and agree that we reserve the right to revoke your access at any time without notice or cause of action for any reason whatsoever.
               </p>
             </section>
+
+            <section>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-4">13. Links</h2>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+                The Site/Services may contain links to sites or be accessed by links from sites that are owned and operated by independent third parties to which these Terms do not apply. We provide links solely as a convenience and the inclusion of the link does not imply that we endorse or accept any responsibility for the content on those sites. We are not responsible for content including but not limited to claims, representations, warranties, offers, illustrations, names, or endorsements on any other sites. Further, we are not, directly or indirectly, implying any approval, association, sponsorship, endorsement, or affiliation with the linked site, unless specifically stated therein, although any such affiliation may be outdated, so please check directly with us for most current information in this regard. Your linking to any other off-site pages or other sites is at your own risk. We recommend that you review any terms of use statement and privacy policy before using any other linked site, including social media sites.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E3A8A] mb-4">14. Contact Information</h2>
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              If you have any questions, complaints, or claims, please mail us at: <a href="mailto:contact@assuriffii.com" className="text-[#1E3A8A] hover:underline font-medium">contact@assuriffii.com</a>.
+              </p>
+
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              The Program and all information conveyed by it are provided to you on an &quot;AS-IS&quot; and &quot;AS AVAILABLE&quot; basis, and AT YOUR OWN RISK TO THE FULLEST EXTENT PERMITTED UNDER APPLICABLE LAW. To the fullest extent permitted under applicable law, we disclaim all warranties, whether express or implied, including without limitation, any warranties of title, merchantability, non-infringement and fitness for a particular purpose and all warranties regarding security, currency, correctness, quality, accuracy, completeness, reliability, performance, timeliness, or continued availability. We are not responsible for cellular network or equipment performance, and you release us of any liability for claims based on hardware, software, electronic, network or other communications malfunctions such as incomplete messages, delayed transmissions or any technical difficulty that may limit your ability to send or receive a message.ment and privacy policy before using any other linked site, including social media sites.
+              </p>
+            </section>
+
           </div>
         </div>
       </div>

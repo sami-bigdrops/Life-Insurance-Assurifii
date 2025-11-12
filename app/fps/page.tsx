@@ -1,5 +1,5 @@
 import Hero from "./components/sections/Hero";
-import Partners from "@/app/fps/components/sections/Partners";
+import Partners from "@/app/components/sections/Partners";
 import Features from "@/app/components/sections/Features";
 import Testimonials from "@/app/components/sections/Testimonials";
 

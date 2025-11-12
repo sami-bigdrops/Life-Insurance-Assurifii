@@ -5,8 +5,8 @@ const Features = () => {
   const features = [
     {
       icon: DollarSign,
-      title: 'Starting at Just $15/Month',
-      description: 'Get up to $250,000 in coverage with rates as low as $15 per month. No hidden fees, no surprises.',
+      title: 'Affordable Monthly Rates',
+      description: 'Get competitive coverage with affordable monthly rates. No hidden fees, no surprises.',
       highlight: 'Affordable'
     },
     {
@@ -17,8 +17,8 @@ const Features = () => {
     },
     {
       icon: Clock,
-      title: 'Instant Approval in 24-48 Hours',
-      description: 'Get approved and covered in as little as 24 hours. No waiting weeks for a decision.',
+      title: 'Fast Approval Process',
+      description: 'Get approved and covered quickly. No waiting weeks for a decision.',
       highlight: 'Fast'
     }
   ]

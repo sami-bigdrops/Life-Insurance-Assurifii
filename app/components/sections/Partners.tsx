@@ -23,7 +23,7 @@ const Partners = () => {
     // ]
 
   return (
-    <div className='w-full py-0 pt-20 md:pt-20 pb-8 lg:pb-0 lg:pt-0 mt-0 lg:mt-80 xl:mt-0 lg:py-16 min-h-content flex flex-col relative mb-10'>
+    <div className='w-full py-0 pt-0 md:pt-20 pb-8 lg:pb-0 lg:pt-0 mt-0 lg:mt-10 xl:mt-0 lg:py-16 min-h-content flex flex-col relative mb-10'>
         <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
             <h2 className='text-lg font-base text-center mb-8'>We Partner With Top Providers</h2>
         </div>
